@@ -64,3 +64,7 @@ Standard Wan 2.2 A14B takes 20–30 steps per expert. Pairing it with the **Ligh
 ## License
 
 MIT
+
+### Free Browser Post-Processing Effects (Zero Upload)
+- [VHS Effect Online Free](https://wan27.org/vhs-effect) — Add 90s VHS tape RGB shift, CRT scanlines, tracking wobble, and VCR date stamps to videos & photos locally in browser.
+- [How to Add VHS Effect to Video & Photos (2026 Guide)](https://wan27.org/blog/how-to-add-vhs-effect-to-video) — Browser, Premiere Pro, DaVinci Resolve, Photoshop, and FFmpeg recipes.
