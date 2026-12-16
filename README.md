@@ -68,3 +68,5 @@ MIT
 ### Free Browser Post-Processing Effects (Zero Upload)
 - [VHS Effect Online Free](https://wan27.org/vhs-effect) — Add 90s VHS tape RGB shift, CRT scanlines, tracking wobble, and VCR date stamps to videos & photos locally in browser.
 - [How to Add VHS Effect to Video & Photos (2026 Guide)](https://wan27.org/blog/how-to-add-vhs-effect-to-video) — Browser, Premiere Pro, DaVinci Resolve, Photoshop, and FFmpeg recipes.
+- **[Glitch Effect Online Free (Video & Photo)](https://wan27.org/glitch-effect)** — Free 100% local HTML5 Canvas RGB channel split, horizontal slice tear, datamosh block corruption & scanline generator (PNG & WebM export, zero upload, zero watermark).
+- **[How to Add Glitch Effect to Video & Photos (2026 Guide)](https://wan27.org/blog/how-to-add-glitch-effect-to-video-and-photo)** — Browser, Photoshop, Premiere Pro, After Effects, and FFmpeg glitch recipes.
